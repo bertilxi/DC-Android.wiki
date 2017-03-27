@@ -18,5 +18,6 @@
 - Cache
 - Funcionamiento offline
 - Integracion con Firebase
+- Mensaje de "No se encontraron resultados" al recibir una respuesta sin materias
 
 ### v 1.2.0
